@@ -10,10 +10,12 @@ I like cats too. Look at this beautiful cat:
 
 
 What I planned to do in the next three years:
-
+1. Become a Carioca Instructor
+1. Play more Petanque. 
+1. Marry to Dua Lipa.
 1. Get my PhD
 1. Obtained my scuba certification
-1. Marry to Dua Lipa.
+
     
     1. To have a dog.
     1. Play more Petanque.
